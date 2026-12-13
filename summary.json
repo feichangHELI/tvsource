@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13 17:33:20",
-  "channels": 554,
-  "usable_sources": 701,
+  "generated_at": "2026-12-13 17:50:39",
+  "channels": 543,
+  "usable_sources": 709,
   "stable_channels": 0,
-  "static_sources": 202,
+  "static_sources": 188,
   "proven_sources": 0,
   "history_days": 1
 }
