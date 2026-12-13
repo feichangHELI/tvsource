@@ -1,6 +1,6 @@
 {
-  "version": "20261209215625",
-  "updated_at": "2026-12-09 21:56:25",
+  "version": "20261213152956",
+  "updated_at": "2026-12-13 15:29:56",
   "min_speed_kbps": 800,
   "keep_best_groups": [
     "央视",
@@ -15,60 +15,67 @@
     "浙江",
     "吉林",
     "四川",
-    "河南",
-    "河北",
     "江苏",
+    "河北",
+    "河南",
+    "山西",
+    "云南",
     "福建",
     "黑龙江",
-    "云南",
-    "辽宁",
-    "山西",
-    "山东",
-    "北京",
     "广东",
-    "新疆",
-    "重庆",
-    "安徽",
     "湖北",
+    "安徽",
+    "辽宁",
+    "重庆",
+    "山东",
+    "新疆",
     "地方"
   ],
   "channels": [
+    {
+      "name": "CCTV-3",
+      "group": "央视",
+      "sources": [
+        {
+          "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4455
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000062.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4250
+        },
+        {
+          "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1153
+        }
+      ]
+    },
     {
       "name": "CCTV-5+",
       "group": "央视",
       "sources": [
         {
+          "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2097
+        },
+        {
           "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2172
-        }
-      ]
-    },
-    {
-      "name": "CCTV-9",
-      "group": "央视",
-      "sources": [
-        {
-          "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 490
-        }
-      ]
-    },
-    {
-      "name": "CCTV-12",
-      "group": "央视",
-      "sources": [
-        {
-          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 572
+          "speed": 6693
         }
       ]
     },
@@ -77,25 +84,58 @@
       "group": "央视",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2735
-        },
-        {
           "url": "https://event.pull.hebtv.com/jishi/cp1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1614
+          "speed": 7149
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5140
         },
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2480
+          "speed": 17096
+        }
+      ]
+    },
+    {
+      "name": "CCTV-15",
+      "group": "央视",
+      "sources": [
+        {
+          "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1717
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000133.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2408
+        }
+      ]
+    },
+    {
+      "name": "CCTV-17",
+      "group": "央视",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000204.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5499
         }
       ]
     },
@@ -108,7 +148,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1446
+          "speed": 9954
         }
       ]
     },
@@ -121,7 +161,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6808
+          "speed": 36578
         }
       ]
     },
@@ -134,7 +174,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2457
+          "speed": 19181
         }
       ]
     },
@@ -147,7 +187,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 8234
+          "speed": 40329
         }
       ]
     },
@@ -160,7 +200,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2361
+          "speed": 6026
         }
       ]
     },
@@ -169,25 +209,25 @@
       "group": "卫视",
       "sources": [
         {
-          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 10082
-        },
-        {
           "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3942
+          "speed": 21546
+        },
+        {
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 12384
         },
         {
           "url": "http://8.138.7.223/tv/api.php?id=hnws4k",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1367
+          "speed": 2442
         }
       ]
     },
@@ -200,21 +240,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6144
+          "speed": 7021
         },
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 7864
+          "speed": 29127
         },
         {
           "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3164
+          "speed": 28086
         }
       ]
     },
@@ -223,11 +263,18 @@
       "group": "卫视",
       "sources": [
         {
+          "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 9306
+        },
+        {
           "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 585
+          "speed": 14838
         }
       ]
     },
@@ -240,7 +287,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 608
+          "speed": 10999
         }
       ]
     },
@@ -253,7 +300,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 736
+          "speed": 5518
         }
       ]
     },
@@ -266,7 +313,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2375
+          "speed": 5913
         }
       ]
     },
@@ -279,7 +326,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1450
+          "speed": 3096
         }
       ]
     },
@@ -292,7 +339,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 720
+          "speed": 4899
         }
       ]
     },
@@ -305,7 +352,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2269
+          "speed": 2532
         }
       ]
     },
@@ -318,21 +365,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 8987
+          "speed": 18504
         },
         {
           "url": "https://event.pull.hebtv.com/live/live101.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3683
+          "speed": 7672
         },
         {
           "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1616
+          "speed": 5782
         }
       ]
     },
@@ -345,14 +392,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3024
+          "speed": 5825
         },
         {
           "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 990
+          "speed": 5173
         }
       ]
     },
@@ -365,7 +412,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 548
+          "speed": 5405
         }
       ]
     },
@@ -378,7 +425,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 918
+          "speed": 7149
         }
       ]
     },
@@ -391,14 +438,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2427
+          "speed": 14979
         },
         {
           "url": "http://120.76.248.139/live/bfgd/4200000483.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 886
+          "speed": 1906
         }
       ]
     },
@@ -411,7 +458,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 682
+          "speed": 5156
         }
       ]
     },
@@ -424,7 +471,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2050
+          "speed": 5657
         }
       ]
     },
@@ -433,11 +480,18 @@
       "group": "卫视",
       "sources": [
         {
+          "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2246
+        },
+        {
           "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1048
+          "speed": 3845
         }
       ]
     },
@@ -450,7 +504,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1446
+          "speed": 4854
         }
       ]
     },
@@ -463,7 +517,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2711
+          "speed": 6003
         }
       ]
     },
@@ -476,20 +530,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2190
-        }
-      ]
-    },
-    {
-      "name": "新疆卫视",
-      "group": "卫视",
-      "sources": [
-        {
-          "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 279
+          "speed": 6446
         }
       ]
     },
@@ -502,14 +543,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3808
+          "speed": 8278
         },
         {
           "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3145
+          "speed": 5847
         }
       ]
     },
@@ -518,11 +559,18 @@
       "group": "卫视",
       "sources": [
         {
+          "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13329
+        },
+        {
           "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1996
+          "speed": 2250
         }
       ]
     },
@@ -535,7 +583,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2504
+          "speed": 10556
         }
       ]
     },
@@ -548,7 +596,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1067
+          "speed": 6446
         }
       ]
     },
@@ -557,11 +605,25 @@
       "group": "卫视",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8",
+          "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1275
+          "speed": 20426
+        },
+        {
+          "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 15123
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 17873
         }
       ]
     },
@@ -574,7 +636,137 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1441
+          "speed": 5538
+        }
+      ]
+    },
+    {
+      "name": "楚汉骄雄",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465854",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 833
+        }
+      ]
+    },
+    {
+      "name": "创世纪",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465852",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1114
+        }
+      ]
+    },
+    {
+      "name": "大时代",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23865161",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 849
+        }
+      ]
+    },
+    {
+      "name": "狄仁杰电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/30080229",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1060
+        }
+      ]
+    },
+    {
+      "name": "电影八点档",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://live.metshop.top/huya/880261?cdn=alicdn",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 970
+        }
+      ]
+    },
+    {
+      "name": "电影搞笑喜剧",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://live.metshop.top/huya/11342423?cdn=alicdn",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 880
+        }
+      ]
+    },
+    {
+      "name": "电影功夫片",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://live.metshop.top/huya/11352941?cdn=alicdn",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 859
+        }
+      ]
+    },
+    {
+      "name": "电影贺岁",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://live.metshop.top/huya/11601971?cdn=alicdn",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 936
+        }
+      ]
+    },
+    {
+      "name": "电影刘德华",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://live.metshop.top/huya/11342424?cdn=alicdn",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 871
+        }
+      ]
+    },
+    {
+      "name": "谍战电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/21059585",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1439
         }
       ]
     },
@@ -587,7 +779,327 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2674
+          "speed": 14563
+        }
+      ]
+    },
+    {
+      "name": "法政先锋",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23863804",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1482
+        }
+      ]
+    },
+    {
+      "name": "封神榜",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465849",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1228
+        }
+      ]
+    },
+    {
+      "name": "功夫电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352941",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 975
+        }
+      ]
+    },
+    {
+      "name": "古天乐电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29982675",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1066
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨影视",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4639
+        }
+      ]
+    },
+    {
+      "name": "黄渤电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352876",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1385
+        }
+      ]
+    },
+    {
+      "name": "鉴证实录",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23903183",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1008
+        }
+      ]
+    },
+    {
+      "name": "金庸武侠",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11342435",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1162
+        }
+      ]
+    },
+    {
+      "name": "李连杰电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11342390",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1273
+        }
+      ]
+    },
+    {
+      "name": "辽宁影视剧",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4977
+        },
+        {
+          "url": "http://dassby.qqff.top:99/live/辽宁影视剧/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1937
+        }
+      ]
+    },
+    {
+      "name": "刘德华电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11342424",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 960
+        }
+      ]
+    },
+    {
+      "name": "鹿鼎记",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23650774",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1078
+        }
+      ]
+    },
+    {
+      "name": "末日电影合集",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1354889019",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1555
+        }
+      ]
+    },
+    {
+      "name": "三国演义",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11602081",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 920
+        }
+      ]
+    },
+    {
+      "name": "扫黄先锋",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465855",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1096
+        }
+      ]
+    },
+    {
+      "name": "射雕英雄传",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23824164",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1018
+        }
+      ]
+    },
+    {
+      "name": "王晶电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11602058",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 925
+        }
+      ]
+    },
+    {
+      "name": "武侠电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11342427",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 874
+        }
+      ]
+    },
+    {
+      "name": "西游记2",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465859",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1372
+        }
+      ]
+    },
+    {
+      "name": "洗冤录",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465851",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1370
+        }
+      ]
+    },
+    {
+      "name": "笑傲江湖",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23865142",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1108
+        },
+        {
+          "url": "https://live.metshop.top/huya/26355790",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1026
+        }
+      ]
+    },
+    {
+      "name": "刑事侦缉档案",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465856",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 803
+        }
+      ]
+    },
+    {
+      "name": "寻秦记",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465848",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1196
+        },
+        {
+          "url": "https://live.metshop.top/huya/30080146",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 824
         }
       ]
     },
@@ -600,7 +1112,40 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1114
+          "speed": 1045
+        }
+      ]
+    },
+    {
+      "name": "倚天屠龙记",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23734246",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1084
+        },
+        {
+          "url": "https://live.metshop.top/huya/11342403",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 863
+        }
+      ]
+    },
+    {
+      "name": "战争电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/21059574",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 940
         }
       ]
     },
@@ -613,21 +1158,112 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6779
-        },
-        {
-          "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5242
+          "speed": 41391
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3177
+          "speed": 30247
+        },
+        {
+          "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 23831
+        }
+      ]
+    },
+    {
+      "name": "甄子丹电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352935",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 889
+        }
+      ]
+    },
+    {
+      "name": "周星驰电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11342412",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 930
+        }
+      ]
+    },
+    {
+      "name": "罪犯电影",
+      "group": "电影",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352962",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1296
+        }
+      ]
+    },
+    {
+      "name": "哆啦A梦",
+      "group": "儿童",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11601963",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1122
+        }
+      ]
+    },
+    {
+      "name": "福州少儿",
+      "group": "儿童",
+      "sources": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 14699
+        }
+      ]
+    },
+    {
+      "name": "灌篮高手",
+      "group": "儿童",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1382735626",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1012
+        }
+      ]
+    },
+    {
+      "name": "海绵宝宝",
+      "group": "儿童",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/douyu/3949681",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1036
         }
       ]
     },
@@ -636,25 +1272,38 @@
       "group": "儿童",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 7117
-        },
-        {
           "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3657
+          "speed": 52428
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2754
+          "speed": 36578
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 32768
+        }
+      ]
+    },
+    {
+      "name": "CGTN纪录",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 3912
         }
       ]
     },
@@ -667,7 +1316,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2697
+          "speed": 25784
         }
       ]
     },
@@ -680,7 +1329,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 918
+          "speed": 27118
+        }
+      ]
+    },
+    {
+      "name": "纪实科教",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2586
         }
       ]
     },
@@ -693,14 +1355,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2508
+          "speed": 4064
         },
         {
           "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 918
+          "speed": 2647
         }
       ]
     },
@@ -713,7 +1375,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1872
+          "speed": 10347
+        }
+      ]
+    },
+    {
+      "name": "九台",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5458
         }
       ]
     },
@@ -726,7 +1401,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3826
+          "speed": 34192
         }
       ]
     },
@@ -739,7 +1414,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2077
+          "speed": 23475
+        }
+      ]
+    },
+    {
+      "name": "玛纳斯",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5041
         }
       ]
     },
@@ -752,7 +1440,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 896
+          "speed": 29127
         }
       ]
     },
@@ -765,7 +1453,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1003
+          "speed": 23475
+        }
+      ]
+    },
+    {
+      "name": "双辽",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 15443
+        }
+      ]
+    },
+    {
+      "name": "通化县",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 3597
+        }
+      ]
+    },
+    {
+      "name": "汪清",
+      "group": "纪录",
+      "sources": [
+        {
+          "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7721
         }
       ]
     },
@@ -778,14 +1505,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 872
+          "speed": 71493
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 809
+          "speed": 68385
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 42509
         }
       ]
     },
@@ -798,7 +1532,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1018
+          "speed": 32768
         }
       ]
     },
@@ -811,7 +1545,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4381
+          "speed": 19418
         }
       ]
     },
@@ -824,7 +1558,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1704
+          "speed": 40329
         }
       ]
     },
@@ -837,14 +1571,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4839
+          "speed": 56173
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2001
+          "speed": 34192
         }
       ]
     },
@@ -857,14 +1591,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6898
+          "speed": 68385
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5637
+          "speed": 54236
         }
       ]
     },
@@ -877,7 +1611,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1585
+          "speed": 56173
+        }
+      ]
+    },
+    {
+      "name": "海宁新闻综合",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 22795
         }
       ]
     },
@@ -890,7 +1637,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4369
+          "speed": 24966
+        }
+      ]
+    },
+    {
+      "name": "湖州公共民生",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 23475
+        }
+      ]
+    },
+    {
+      "name": "湖州文化娱乐",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 16732
+        }
+      ]
+    },
+    {
+      "name": "湖州新闻综合",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 16912
         }
       ]
     },
@@ -903,7 +1689,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5057
+          "speed": 14429
+        },
+        {
+          "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7084
         }
       ]
     },
@@ -916,7 +1709,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1705
+          "speed": 41391
         }
       ]
     },
@@ -925,25 +1718,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1335
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed#http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 992
+          "speed": 68385
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 928
+          "speed": 58254
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 54236
         }
       ]
     },
@@ -956,7 +1749,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1897
+          "speed": 42509
         }
       ]
     },
@@ -965,18 +1758,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1525
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1367
+          "speed": 54236
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 49152
         }
       ]
     },
@@ -989,7 +1782,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 929
+          "speed": 50737
         }
       ]
     },
@@ -1002,14 +1795,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1920
+          "speed": 58254
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 974
+          "speed": 41391
         }
       ]
     },
@@ -1022,7 +1815,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1040
+          "speed": 43690
         }
       ]
     },
@@ -1035,7 +1828,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5368
+          "speed": 23831
         }
       ]
     },
@@ -1044,11 +1837,25 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 68385
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13559
+        },
+        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 922
+          "speed": 12288
         }
       ]
     },
@@ -1057,18 +1864,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1925
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1240
+          "speed": 22153
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6750
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4766
         }
       ]
     },
@@ -1081,7 +1895,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3382
+          "speed": 49152
         }
       ]
     },
@@ -1090,18 +1904,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4022
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3951
+          "speed": 58254
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 52428
         }
       ]
     },
@@ -1114,7 +1928,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2306
+          "speed": 10147
         }
       ]
     },
@@ -1127,14 +1941,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3709
+          "speed": 30247
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2337
+          "speed": 9590
         }
       ]
     },
@@ -1147,14 +1961,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5719
+          "speed": 52428
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1468
+          "speed": 44938
         }
       ]
     },
@@ -1167,7 +1981,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2108
+          "speed": 29676
         }
       ]
     },
@@ -1180,7 +1994,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4532
+          "speed": 22153
         }
       ]
     },
@@ -1193,7 +2007,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3158
+          "speed": 21845
         }
       ]
     },
@@ -1206,7 +2020,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 903
+          "speed": 65536
         }
       ]
     },
@@ -1215,18 +2029,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1354
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 865
+          "speed": 71493
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 49152
         }
       ]
     },
@@ -1239,7 +2053,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4869
+          "speed": 56173
         }
       ]
     },
@@ -1252,7 +2066,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2316
+          "speed": 19181
         }
       ]
     },
@@ -1265,7 +2079,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2427
+          "speed": 18950
         }
       ]
     },
@@ -1278,7 +2092,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2823
+          "speed": 20695
         }
       ]
     },
@@ -1291,7 +2105,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4854
+          "speed": 12098
         }
       ]
     },
@@ -1300,11 +2114,18 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21254
+        },
+        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5313
+          "speed": 12384
         }
       ]
     },
@@ -1317,7 +2138,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4493
+          "speed": 26214
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 20695
         }
       ]
     },
@@ -1330,7 +2158,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5719
+          "speed": 27594
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 22795
         }
       ]
     },
@@ -1343,7 +2178,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 7084
+          "speed": 46260
         }
       ]
     },
@@ -1356,7 +2191,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3332
+          "speed": 11234
         }
       ]
     },
@@ -1365,18 +2200,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?zzhed",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3096
-        },
-        {
           "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2754
+          "speed": 6693
+        },
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6419
         }
       ]
     },
@@ -1389,7 +2224,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3114
+          "speed": 8594
         }
       ]
     },
@@ -1398,25 +2233,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8",
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3256
-        },
-        {
-          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8?zzhed",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3090
+          "speed": 10847
         },
         {
           "url": "http://live.shaoxing.com.cn/video/s10001-sxhb/index.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2854
+          "speed": 9418
+        },
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7635
         }
       ]
     },
@@ -1429,7 +2264,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6808
+          "speed": 39321
         }
       ]
     },
@@ -1438,11 +2273,18 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 58254
+        },
+        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 800
+          "speed": 24576
         }
       ]
     },
@@ -1455,7 +2297,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4667
+          "speed": 8594
         }
       ]
     },
@@ -1468,7 +2310,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6049
+          "speed": 60494
         }
       ]
     },
@@ -1481,7 +2323,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4161
+          "speed": 37449
         }
       ]
     },
@@ -1494,7 +2336,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 917
+          "speed": 58254
         }
       ]
     },
@@ -1507,7 +2349,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 903
+          "speed": 65536
         }
       ]
     },
@@ -1520,7 +2362,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5577
+          "speed": 49152
         }
       ]
     },
@@ -1529,31 +2371,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 860
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 802
-        }
-      ]
-    },
-    {
-      "name": "象山综合",
-      "group": "浙江",
-      "sources": [
+          "speed": 78643
+        },
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+          "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4809
+          "speed": 54236
         }
       ]
     },
@@ -1562,25 +2391,25 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 65536
+        },
+        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 8501
+          "speed": 58254
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5190
-        },
-        {
-          "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3001
+          "speed": 31457
         }
       ]
     },
@@ -1593,14 +2422,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6779
+          "speed": 24966
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5242
+          "speed": 24197
         }
       ]
     },
@@ -1613,7 +2442,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3120
+          "speed": 18950
         }
       ]
     },
@@ -1626,21 +2455,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6216
+          "speed": 23475
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1372
+          "speed": 16215
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1354
+          "speed": 15123
         }
       ]
     },
@@ -1653,7 +2482,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5637
+          "speed": 71493
         }
       ]
     },
@@ -1666,7 +2495,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 895
+          "speed": 47662
         }
       ]
     },
@@ -1679,7 +2508,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3799
+          "speed": 27118
         }
       ]
     },
@@ -1692,7 +2521,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2599
+          "speed": 41391
+        }
+      ]
+    },
+    {
+      "name": "新昌新闻综合",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 54236
         }
       ]
     },
@@ -1701,18 +2543,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3961
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1852
+          "speed": 36578
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 30247
         }
       ]
     },
@@ -1725,7 +2567,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 910
+          "speed": 56173
         }
       ]
     },
@@ -1738,14 +2580,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1261
+          "speed": 54236
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1099
+          "speed": 43690
         }
       ]
     },
@@ -1758,7 +2600,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4612
+          "speed": 44938
         }
       ]
     },
@@ -1771,14 +2613,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2950
+          "speed": 40329
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2844
+          "speed": 31457
         }
       ]
     },
@@ -1791,7 +2633,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5057
+          "speed": 50737
         }
       ]
     },
@@ -1800,25 +2642,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 7149
-        },
-        {
-          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3826
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1678
+          "speed": 68385
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 58254
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 43690
         }
       ]
     },
@@ -1827,18 +2669,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6750
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1785
+          "speed": 68385
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 68385
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 47662
         }
       ]
     },
@@ -1847,18 +2696,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1240
+          "speed": 65536
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1049
+          "speed": 49152
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 34192
         }
       ]
     },
@@ -1871,7 +2727,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1070
+          "speed": 20164
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 18504
         }
       ]
     },
@@ -1884,7 +2747,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3216
+          "speed": 5242
         }
       ]
     },
@@ -1897,7 +2760,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3582
+          "speed": 5173
         }
       ]
     },
@@ -1910,21 +2773,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6959
-        },
-        {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6750
+          "speed": 58254
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5890
+          "speed": 56173
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 50737
         }
       ]
     },
@@ -1933,25 +2796,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5890
-        },
-        {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5057
+          "speed": 71493
         },
         {
-          "url": "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4667
+          "speed": 68385
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 60494
         }
       ]
     },
@@ -1964,7 +2827,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 8411
+          "speed": 13329
         }
       ]
     },
@@ -1977,7 +2840,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4559
+          "speed": 22795
         }
       ]
     },
@@ -1986,18 +2849,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4405
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2008
+          "speed": 54236
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 32768
         }
       ]
     },
@@ -2010,7 +2873,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4585
+          "speed": 42509
         }
       ]
     },
@@ -2023,7 +2886,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4183
+          "speed": 47662
         }
       ]
     },
@@ -2036,7 +2899,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 7561
+          "speed": 44938
         }
       ]
     },
@@ -2045,25 +2908,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2643
+          "speed": 71493
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2612
+          "speed": 62914
         },
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2266
+          "speed": 62914
         }
       ]
     },
@@ -2072,25 +2935,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 9306
-        },
-        {
           "url": "http://ali-vl.cztv.com/channels/lantian/channel003/360p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4455
+          "speed": 60494
         },
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8#https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3692
+          "speed": 58254
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 47662
         }
       ]
     },
@@ -2099,18 +2962,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4043
-        },
-        {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2212
+          "speed": 60494
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 58254
         }
       ]
     },
@@ -2123,7 +2986,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2754
+          "speed": 32099
         }
       ]
     },
@@ -2136,21 +2999,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3624
+          "speed": 52428
         },
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2939
+          "speed": 50737
         },
         {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2697
+          "speed": 49152
         }
       ]
     },
@@ -2159,18 +3022,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2508
-        },
-        {
           "url": "http://ali-vl.cztv.com/channels/lantian/channel006/360p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2397
+          "speed": 78643
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 41391
         }
       ]
     },
@@ -2183,7 +3046,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5935
+          "speed": 44938
         }
       ]
     },
@@ -2192,25 +3055,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 8366
+          "speed": 58254
         },
         {
           "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3464
+          "speed": 56173
         },
         {
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2749
+          "speed": 43690
         }
       ]
     },
@@ -2219,11 +3082,25 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6168
+        },
+        {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2918
+          "speed": 56173
+        },
+        {
+          "url": "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6241
         }
       ]
     },
@@ -2236,7 +3113,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3893
+          "speed": 65536
         }
       ]
     },
@@ -2245,25 +3122,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6750
-        },
-        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4946
+          "speed": 47662
         },
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3864
+          "speed": 47662
+        },
+        {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 44938
         }
       ]
     },
@@ -2276,7 +3153,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5557
+          "speed": 71493
         }
       ]
     },
@@ -2289,7 +3166,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3108
+          "speed": 20164
         }
       ]
     },
@@ -2298,25 +3175,25 @@
       "group": "浙江",
       "sources": [
         {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 60494
+        },
+        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6192
+          "speed": 56173
         },
         {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5173
-        },
-        {
-          "url": "http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3932
+          "speed": 43690
         }
       ]
     },
@@ -2329,7 +3206,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5617
+          "speed": 60494
         }
       ]
     },
@@ -2342,7 +3219,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2928
+          "speed": 37449
         }
       ]
     },
@@ -2355,7 +3232,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4839
+          "speed": 22153
         }
       ]
     },
@@ -2368,7 +3245,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1329
+          "speed": 11397
         }
       ]
     },
@@ -2381,7 +3258,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1461
+          "speed": 19418
         }
       ]
     },
@@ -2394,14 +3271,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5480
+          "speed": 62914
         },
         {
           "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2416
+          "speed": 46260
         }
       ]
     },
@@ -2414,7 +3291,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3574
+          "speed": 47662
         }
       ]
     },
@@ -2423,18 +3300,25 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6367
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4839
+          "speed": 62914
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 58254
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed#http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 42509
         }
       ]
     },
@@ -2447,7 +3331,27 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4002
+          "speed": 34952
+        }
+      ]
+    },
+    {
+      "name": "嵊泗综合",
+      "group": "浙江",
+      "sources": [
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 54236
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 52428
         }
       ]
     },
@@ -2460,7 +3364,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3510
+          "speed": 26214
         }
       ]
     },
@@ -2469,18 +3373,18 @@
       "group": "浙江",
       "sources": [
         {
-          "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3542
-        },
-        {
           "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4418
+          "speed": 28597
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 47662
         }
       ]
     },
@@ -2493,7 +3397,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 7117
+          "speed": 60494
         }
       ]
     },
@@ -2506,7 +3410,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6808
+          "speed": 71493
         }
       ]
     },
@@ -2519,7 +3423,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4993
+          "speed": 46260
         }
       ]
     },
@@ -2532,7 +3436,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4239
+          "speed": 18289
         }
       ]
     },
@@ -2545,7 +3449,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4468
+          "speed": 6072
         }
       ]
     },
@@ -2558,7 +3462,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2729
+          "speed": 15443
         }
       ]
     },
@@ -2571,7 +3475,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2870
+          "speed": 9709
         }
       ]
     },
@@ -2584,14 +3488,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2647
+          "speed": 18289
         },
         {
           "url": "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1300
+          "speed": 11234
         }
       ]
     },
@@ -2604,7 +3508,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3013
+          "speed": 16732
         }
       ]
     },
@@ -2617,14 +3521,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3718
+          "speed": 23475
         },
         {
           "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2823
+          "speed": 20971
         }
       ]
     },
@@ -2637,7 +3541,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2917
+          "speed": 9450
         }
       ]
     },
@@ -2650,7 +3554,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4653
+          "speed": 18504
         }
       ]
     },
@@ -2663,7 +3567,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3518
+          "speed": 13443
         }
       ]
     },
@@ -2676,7 +3580,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2833
+          "speed": 17873
         }
       ]
     },
@@ -2689,7 +3593,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4150
+          "speed": 15572
         }
       ]
     },
@@ -2702,7 +3606,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3591
+          "speed": 9091
         }
       ]
     },
@@ -2715,7 +3619,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3981
+          "speed": 19181
         }
       ]
     },
@@ -2728,7 +3632,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2469
+          "speed": 12288
         }
       ]
     },
@@ -2741,7 +3645,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1607
+          "speed": 10731
         }
       ]
     },
@@ -2754,7 +3658,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1529
+          "speed": 6808
         }
       ]
     },
@@ -2767,7 +3671,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3981
+          "speed": 5499
         }
       ]
     },
@@ -2780,7 +3684,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4239
+          "speed": 19928
         }
       ]
     },
@@ -2793,7 +3697,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2725
+          "speed": 17672
         }
       ]
     },
@@ -2806,7 +3710,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1824
+          "speed": 11565
         }
       ]
     },
@@ -2819,14 +3723,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 968
+          "speed": 5276
         },
         {
           "url": "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 870
+          "speed": 3165
         }
       ]
     },
@@ -2839,7 +3743,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3365
+          "speed": 10018
         }
       ]
     },
@@ -2848,18 +3752,18 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1469
-        },
-        {
           "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1154
+          "speed": 16732
+        },
+        {
+          "url": "http://stream5.jlntv.cn/lh/sd/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 14838
         }
       ]
     },
@@ -2872,7 +3776,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 936
+          "speed": 16049
         }
       ]
     },
@@ -2885,7 +3789,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4418
+          "speed": 5242
         }
       ]
     },
@@ -2894,18 +3798,18 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1005
-        },
-        {
           "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 988
+          "speed": 19418
+        },
+        {
+          "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 16732
         }
       ]
     },
@@ -2914,25 +3818,25 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6990
-        },
-        {
           "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6003
+          "speed": 23831
+        },
+        {
+          "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 18289
         },
         {
           "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5957
+          "speed": 16556
         }
       ]
     },
@@ -2941,18 +3845,18 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3015
-        },
-        {
           "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2904
+          "speed": 10050
+        },
+        {
+          "url": "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 9311
         }
       ]
     },
@@ -2961,18 +3865,18 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3771
-        },
-        {
           "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8?zjild",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2169
+          "speed": 17379
+        },
+        {
+          "url": "http://stream11.jlntv.cn/shuangyang/sd/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21996
         }
       ]
     },
@@ -2985,7 +3889,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3503
+          "speed": 8411
         }
       ]
     },
@@ -2998,7 +3902,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 7248
+          "speed": 7825
         }
       ]
     },
@@ -3011,7 +3915,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4405
+          "speed": 14298
         }
       ]
     },
@@ -3024,7 +3928,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2103
+          "speed": 2573
         }
       ]
     },
@@ -3037,7 +3941,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3632
+          "speed": 16049
         }
       ]
     },
@@ -3046,18 +3950,18 @@
       "group": "吉林",
       "sources": [
         {
-          "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2161
-        },
-        {
           "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 801
+          "speed": 7195
+        },
+        {
+          "url": "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4985
         }
       ]
     },
@@ -3070,7 +3974,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3790
+          "speed": 17968
         }
       ]
     },
@@ -3083,7 +3987,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2984
+          "speed": 16016
         }
       ]
     },
@@ -3096,7 +4000,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5782
+          "speed": 6131
+        }
+      ]
+    },
+    {
+      "name": "朝天综合",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10847
         }
       ]
     },
@@ -3105,18 +4022,52 @@
       "group": "四川",
       "sources": [
         {
-          "url": "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv",
+          "url": "https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2016
+          "speed": 10699
         },
         {
           "url": "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv?zsicd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1598
+          "speed": 6072
+        },
+        {
+          "url": "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1781
+        }
+      ]
+    },
+    {
+      "name": "广安公共",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10922
+        },
+        {
+          "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10847
+        },
+        {
+          "url": "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10773
         }
       ]
     },
@@ -3129,7 +4080,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1975
+          "speed": 8192
         }
       ]
     },
@@ -3142,7 +4093,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2697
+          "speed": 10213
+        }
+      ]
+    },
+    {
+      "name": "广元综合",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11315
         }
       ]
     },
@@ -3155,7 +4119,27 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4381
+          "speed": 8024
+        },
+        {
+          "url": "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8594
+        }
+      ]
+    },
+    {
+      "name": "剑阁综合",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11397
         }
       ]
     },
@@ -3168,7 +4152,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1018
+          "speed": 8065
         }
       ]
     },
@@ -3181,7 +4165,27 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 826
+          "speed": 9954
+        },
+        {
+          "url": "http://175.155.106.72:89/live1/live1.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 9252
+        }
+      ]
+    },
+    {
+      "name": "名山综合",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4930
         }
       ]
     },
@@ -3194,7 +4198,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3304
+          "speed": 6664
         }
       ]
     },
@@ -3207,7 +4211,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1747
+          "speed": 1035
         }
       ]
     },
@@ -3220,7 +4224,33 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3464
+          "speed": 8192
+        }
+      ]
+    },
+    {
+      "name": "绍兴文化影视",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6192
+        }
+      ]
+    },
+    {
+      "name": "绍兴文化影院",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8?zzhed",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5208
         }
       ]
     },
@@ -3233,7 +4263,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2026
+          "speed": 8456
         }
       ]
     },
@@ -3246,7 +4276,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1998
+          "speed": 11737
         }
       ]
     },
@@ -3259,20 +4289,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3072
-        }
-      ]
-    },
-    {
-      "name": "四川汶川新闻综合",
-      "group": "四川",
-      "sources": [
-        {
-          "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2184
+          "speed": 4884
         }
       ]
     },
@@ -3281,57 +4298,58 @@
       "group": "四川",
       "sources": [
         {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 9892
+        },
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7825
+        },
+        {
           "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3114
+          "speed": 7635
         }
       ]
     },
     {
-      "name": "营山电视台",
+      "name": "旺苍新闻综合",
       "group": "四川",
       "sources": [
         {
-          "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
+          "url": "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3036
-        }
-      ]
-    },
-    {
-      "name": "沐川综合",
-      "group": "四川",
-      "sources": [
-        {
-          "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2639
-        }
-      ]
-    },
-    {
-      "name": "汶川新闻综合",
-      "group": "四川",
-      "sources": [
-        {
-          "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2928
+          "speed": 7182
         },
         {
-          "url": "http://live.iwcmt.cn:90/live/zhxw.m3u8?zsicd",
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2024
+          "speed": 6608
+        }
+      ]
+    },
+    {
+      "name": "荥经综合",
+      "group": "四川",
+      "sources": [
+        {
+          "url": "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13217
         }
       ]
     },
@@ -3340,378 +4358,64 @@
       "group": "四川",
       "sources": [
         {
-          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6316
-        },
-        {
           "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4106
+          "speed": 9954
         },
         {
           "url": "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3961
-        }
-      ]
-    },
-    {
-      "name": "河南范县新闻综合",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9080/13603832636/13abd3089d9c47058fe34c49a6182981.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3771
-        }
-      ]
-    },
-    {
-      "name": "河南鹤岗新闻综合",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1455
-        }
-      ]
-    },
-    {
-      "name": "河南睛彩中原",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9080/19903718786/854deb36f8db4c9098cad18cc35bd632.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4506
-        }
-      ]
-    },
-    {
-      "name": "河南上街电视台",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2625
-        }
-      ]
-    },
-    {
-      "name": "河南新野综合",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9081/tv/11329-1.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3072
+          "speed": 9649
         },
         {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
+          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1368
+          "speed": 7710
         }
       ]
     },
     {
-      "name": "河南延津综合",
-      "group": "河南",
+      "name": "泸州公共",
+      "group": "四川",
       "sources": [
         {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8",
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel102221/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2956
+          "speed": 7084
         }
       ]
     },
     {
-      "name": "河南移动戏曲",
-      "group": "河南",
+      "name": "泸州科教",
+      "group": "四川",
       "sources": [
         {
-          "url": "http://live.dxhmt.cn:9080/19903718786/a9aab4c5eef74da18d684c75c6dd7e10.m3u8",
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel103074/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1274
+          "speed": 7864
         }
       ]
     },
     {
-      "name": "河南永城新闻",
-      "group": "河南",
+      "name": "泸州新闻综合",
+      "group": "四川",
       "sources": [
         {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8",
+          "url": "http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2912
-        }
-      ]
-    },
-    {
-      "name": "平顶山城市",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9080/13781808226/9cd43fb472b04787970623e77ae58199.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 812
-        }
-      ]
-    },
-    {
-      "name": "平顶山公共",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9080/13781808226/fd44664050dc4e8c8b1157e869721c0e.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 809
-        }
-      ]
-    },
-    {
-      "name": "平顶山新闻",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 926
-        }
-      ]
-    },
-    {
-      "name": "永城综合",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://live.dxhmt.cn:9081/tv/11481-1.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 6096
-        },
-        {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1024
-        }
-      ]
-    },
-    {
-      "name": "荥阳综合",
-      "group": "河南",
-      "sources": [
-        {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5423
-        },
-        {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5242
-        },
-        {
-          "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3375
-        }
-      ]
-    },
-    {
-      "name": "邯郸公共",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2625
-        }
-      ]
-    },
-    {
-      "name": "邯郸科教",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2469
-        }
-      ]
-    },
-    {
-      "name": "河北4K",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3152
-        }
-      ]
-    },
-    {
-      "name": "河北衡山",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 825
-        }
-      ]
-    },
-    {
-      "name": "河北荆门新闻",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3419
-        }
-      ]
-    },
-    {
-      "name": "河北农民",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5935
-        }
-      ]
-    },
-    {
-      "name": "平泉综合",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 809
-        }
-      ]
-    },
-    {
-      "name": "任丘综合",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 867
-        }
-      ]
-    },
-    {
-      "name": "兴隆综合",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1660
-        }
-      ]
-    },
-    {
-      "name": "邢台生活",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4250
-        }
-      ]
-    },
-    {
-      "name": "邢台综合",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1652
-        }
-      ]
-    },
-    {
-      "name": "雅安新闻综合",
-      "group": "河北",
-      "sources": [
-        {
-          "url": "https://play.yunxya.com/channellive/xinwen.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 978
+          "speed": 4418
         }
       ]
     },
@@ -3724,7 +4428,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1235
+          "speed": 16556
+        }
+      ]
+    },
+    {
+      "name": "句容影院",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5836
+        }
+      ]
+    },
+    {
+      "name": "南京教科",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11890
+        }
+      ]
+    },
+    {
+      "name": "南京新闻综合",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21254
         }
       ]
     },
@@ -3737,14 +4480,73 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4681
+          "speed": 37449
         },
         {
           "url": "https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4150
+          "speed": 30247
+        },
+        {
+          "url": "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 24197
+        }
+      ]
+    },
+    {
+      "name": "苏州社会经济",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 40329
+        }
+      ]
+    },
+    {
+      "name": "苏州生活资讯",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 50737
+        }
+      ]
+    },
+    {
+      "name": "苏州文化生活",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 49152
+        }
+      ]
+    },
+    {
+      "name": "苏州新闻综合",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 41391
         }
       ]
     },
@@ -3757,7 +4559,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2578
+          "speed": 9954
+        }
+      ]
+    },
+    {
+      "name": "武进生活",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 3290
         }
       ]
     },
@@ -3770,7 +4585,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1318
+          "speed": 2461
         }
       ]
     },
@@ -3783,7 +4598,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1103
+          "speed": 3632
+        }
+      ]
+    },
+    {
+      "name": "武进新闻频道",
+      "group": "江苏",
+      "sources": [
+        {
+          "url": "https://live.wjyanghu.com/live/CH1.m3u8?zjiangsd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2476
         }
       ]
     },
@@ -3796,7 +4624,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1673
+          "speed": 7943
         }
       ]
     },
@@ -3809,7 +4637,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1872
+          "speed": 6026
         }
       ]
     },
@@ -3822,7 +4650,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3269
+          "speed": 7903
         }
       ]
     },
@@ -3835,7 +4663,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2021
+          "speed": 6721
         }
       ]
     },
@@ -3848,7 +4676,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2029
+          "speed": 10485
         }
       ]
     },
@@ -3861,464 +4689,485 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2434
+          "speed": 9709
         },
         {
           "url": "http://zjtv-wshls.homecdn.com/live/2aa50.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2326
+          "speed": 9362
         }
       ]
     },
     {
-      "name": "福建福州少儿",
-      "group": "福建",
+      "name": "昌黎综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2803
+          "speed": 13677
         }
       ]
     },
     {
-      "name": "福建福州生活",
-      "group": "福建",
+      "name": "邯郸公共",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3495
+          "speed": 3700
         }
       ]
     },
     {
-      "name": "福建福州新闻",
-      "group": "福建",
+      "name": "邯郸公共频道",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2316
+          "speed": 11915
         }
       ]
     },
     {
-      "name": "福建云霄综合",
-      "group": "福建",
+      "name": "邯郸科技教育",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1471
+          "speed": 12192
         }
       ]
     },
     {
-      "name": "福州电视台少儿频道(FZTV少儿)",
-      "group": "福建",
+      "name": "邯郸科教",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2735
+          "speed": 8065
         }
       ]
     },
     {
-      "name": "福州广播电视台都市生活频道(FZTV3)",
-      "group": "福建",
+      "name": "邯郸新闻",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4262
+          "speed": 14043
         }
       ]
     },
     {
-      "name": "福州广播电视台新闻综合频道(FZTV1)",
-      "group": "福建",
+      "name": "河北4K",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "url": "https://event.pull.hebtv.com:443/live/live101.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2408
+          "speed": 7825
         }
       ]
     },
     {
-      "name": "福州生活",
-      "group": "福建",
+      "name": "河北衡山",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5868
+          "speed": 6316
         }
       ]
     },
     {
-      "name": "晋江电视台",
-      "group": "福建",
+      "name": "河北荆门新闻",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.jinjiang.tv/1/sd/live.m3u8?zfud",
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5190
+          "speed": 15728
         }
       ]
     },
     {
-      "name": "哈尔滨生活",
-      "group": "黑龙江",
+      "name": "河北农民",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8?zhebd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2808
+          "speed": 12787
         }
       ]
     },
     {
-      "name": "哈尔滨新闻综合",
-      "group": "黑龙江",
+      "name": "滦平新闻",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
+          "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2764
+          "speed": 1990
         }
       ]
     },
     {
-      "name": "哈尔滨影",
-      "group": "黑龙江",
+      "name": "平泉综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2361
+          "speed": 5349
         }
       ]
     },
     {
-      "name": "黑龙江哈尔滨生活",
-      "group": "黑龙江",
+      "name": "任丘综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2011
+          "speed": 12684
         }
       ]
     },
     {
-      "name": "黑龙江哈尔滨新闻",
-      "group": "黑龙江",
+      "name": "兴隆综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1789
+          "speed": 10847
         }
       ]
     },
     {
-      "name": "黑龙江哈尔滨影视",
-      "group": "黑龙江",
+      "name": "邢台生活",
+      "group": "河北",
       "sources": [
         {
-          "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8",
+          "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1791
+          "speed": 8786
         }
       ]
     },
     {
-      "name": "黑龙江新闻法治",
-      "group": "黑龙江",
+      "name": "邢台综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8?zheild",
+          "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 895
+          "speed": 1730
         }
       ]
     },
     {
-      "name": "黑龙江影",
-      "group": "黑龙江",
+      "name": "雅安新闻综合",
+      "group": "河北",
       "sources": [
         {
-          "url": "https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild",
+          "url": "https://play.yunxya.com/channellive/xinwen.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1022
+          "speed": 13443
         }
       ]
     },
     {
-      "name": "鬼吹灯之精绝古城",
-      "group": "云南",
+      "name": "河南范县新闻综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "https://live.metshop.top/huya/11352871",
+          "url": "http://live.dxhmt.cn:9080/13603832636/13abd3089d9c47058fe34c49a6182981.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 881
+          "speed": 49152
         }
       ]
     },
     {
-      "name": "丘北电视台",
-      "group": "云南",
+      "name": "河南鹤岗新闻综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel14/playlist.m3u8",
+          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2175
+          "speed": 8278
         }
       ]
     },
     {
-      "name": "文山州公共",
-      "group": "云南",
+      "name": "河南睛彩中原",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8?zyund",
+          "url": "http://live.dxhmt.cn:9080/19903718786/854deb36f8db4c9098cad18cc35bd632.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 816
+          "speed": 60494
         }
       ]
     },
     {
-      "name": "文山综合",
-      "group": "云南",
+      "name": "河南上街电视台",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
+          "url": "http://tvpull.dxhmt.cn:9081/tv/10106-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2508
+          "speed": 15572
         }
       ]
     },
     {
-      "name": "云南文山市电视台",
-      "group": "云南",
+      "name": "河南新野综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel17/playlist.m3u8",
+          "url": "http://live.dxhmt.cn:9081/tv/11329-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2309
-        }
-      ]
-    },
-    {
-      "name": "云南文山州公共",
-      "group": "云南",
-      "sources": [
-        {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2383
-        }
-      ]
-    },
-    {
-      "name": "云南文山州新闻综合",
-      "group": "云南",
-      "sources": [
-        {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2340
-        }
-      ]
-    },
-    {
-      "name": "云南砚山频道",
-      "group": "云南",
-      "sources": [
-        {
-          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2213
-        }
-      ]
-    },
-    {
-      "name": "朝阳新闻综合",
-      "group": "辽宁",
-      "sources": [
-        {
-          "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 901
-        }
-      ]
-    },
-    {
-      "name": "辽宁都市",
-      "group": "辽宁",
-      "sources": [
-        {
-          "url": "http://120.76.248.139/live/bfgd/4200000610.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2423
+          "speed": 68385
         },
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000068.m3u8",
+          "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 868
+          "speed": 14298
         }
       ]
     },
     {
-      "name": "辽宁公共",
-      "group": "辽宁",
+      "name": "河南延津综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
+          "url": "http://tvpull.dxhmt.cn:9081/tv/10726-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2394
+          "speed": 17873
+        }
+      ]
+    },
+    {
+      "name": "河南移动戏曲",
+      "group": "河南",
+      "sources": [
+        {
+          "url": "http://live.dxhmt.cn:9080/19903718786/a9aab4c5eef74da18d684c75c6dd7e10.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 65536
+        }
+      ]
+    },
+    {
+      "name": "河南永城新闻",
+      "group": "河南",
+      "sources": [
+        {
+          "url": "http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 14979
+        }
+      ]
+    },
+    {
+      "name": "梨园",
+      "group": "河南",
+      "sources": [
+        {
+          "url": "http://live.dxhmt.cn:9080/19903718786/3159ec673c114135816d45dd52ad7396.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 56173
         },
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8",
+          "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1089
+          "speed": 10147
         }
       ]
     },
     {
-      "name": "辽宁教育青少",
-      "group": "辽宁",
+      "name": "平顶山城市",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
+          "url": "http://live.dxhmt.cn:9080/13781808226/9cd43fb472b04787970623e77ae58199.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2142
+          "speed": 71493
         }
       ]
     },
     {
-      "name": "辽宁经济",
-      "group": "辽宁",
+      "name": "平顶山公共",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000076.m3u8",
+          "url": "http://live.dxhmt.cn:9080/13781808226/fd44664050dc4e8c8b1157e869721c0e.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2565
+          "speed": 50737
+        }
+      ]
+    },
+    {
+      "name": "平顶山新闻",
+      "group": "河南",
+      "sources": [
+        {
+          "url": "http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 58254
+        }
+      ]
+    },
+    {
+      "name": "新野综合",
+      "group": "河南",
+      "sources": [
+        {
+          "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 18950
         },
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+          "url": "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1785
+          "speed": 18078
         }
       ]
     },
     {
-      "name": "辽宁生活",
-      "group": "辽宁",
+      "name": "永城综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+          "url": "http://live.dxhmt.cn:9081/tv/11481-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1024
+          "speed": 54236
+        },
+        {
+          "url": "http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 20426
         }
       ]
     },
     {
-      "name": "辽宁体育",
-      "group": "辽宁",
+      "name": "荥阳综合",
+      "group": "河南",
       "sources": [
         {
-          "url": "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8",
+          "url": "http://live.dxhmt.cn:9081/tv/10182-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1433
+          "speed": 54236
+        },
+        {
+          "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21845
+        },
+        {
+          "url": "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 16384
         }
       ]
     },
     {
-      "name": "辽宁影视剧",
-      "group": "辽宁",
+      "name": "长子综合",
+      "group": "山西",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8",
+          "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 819
+          "speed": 12483
         }
       ]
     },
@@ -4327,11 +5176,31 @@
       "group": "山西",
       "sources": [
         {
+          "url": "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10347
+        },
+        {
           "url": "http://lbyzztfe.live.sxmty.com:80/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1148
+          "speed": 7786
+        }
+      ]
+    },
+    {
+      "name": "怀仁综合",
+      "group": "山西",
+      "sources": [
+        {
+          "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10999
         }
       ]
     },
@@ -4344,7 +5213,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1422
+          "speed": 9892
         }
       ]
     },
@@ -4357,7 +5226,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1408
+          "speed": 7903
         }
       ]
     },
@@ -4370,7 +5239,40 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2574
+          "speed": 56173
+        }
+      ]
+    },
+    {
+      "name": "太谷新闻综合",
+      "group": "山西",
+      "sources": [
+        {
+          "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 9252
+        },
+        {
+          "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8065
+        }
+      ]
+    },
+    {
+      "name": "万荣综合",
+      "group": "山西",
+      "sources": [
+        {
+          "url": "http://60.222.246.220:19433/hls1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8065
         }
       ]
     },
@@ -4383,14 +5285,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2984
+          "speed": 8278
         },
         {
           "url": "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2545
+          "speed": 6367
         }
       ]
     },
@@ -4403,157 +5305,419 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2536
+          "speed": 7943
         }
       ]
     },
     {
-      "name": "菏泽经济生活",
-      "group": "山东",
+      "name": "鬼吹灯之精绝古城",
+      "group": "云南",
       "sources": [
         {
-          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd",
+          "url": "https://live.metshop.top/huya/11352871",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1500
+          "speed": 893
         }
       ]
     },
     {
-      "name": "菏泽新闻综合",
-      "group": "山东",
+      "name": "麻栗坡电视台",
+      "group": "云南",
       "sources": [
         {
-          "url": "http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel18/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1568
+          "speed": 5140
+        }
+      ]
+    },
+    {
+      "name": "丘北电视台",
+      "group": "云南",
+      "sources": [
+        {
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel14/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4297
+        }
+      ]
+    },
+    {
+      "name": "文山州公共",
+      "group": "云南",
+      "sources": [
+        {
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8?zyund",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4930
         },
         {
-          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1516
+          "speed": 4532
         }
       ]
     },
     {
-      "name": "济南历下融媒1",
-      "group": "山东",
+      "name": "文山州新闻综合",
+      "group": "云南",
       "sources": [
         {
-          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv01/index.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8?zyund",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1409
+          "speed": 4418
         }
       ]
     },
     {
-      "name": "济南历下融媒2",
-      "group": "山东",
+      "name": "文山综合",
+      "group": "云南",
       "sources": [
         {
-          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv02/index.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1781
+          "speed": 4532
         }
       ]
     },
     {
-      "name": "济南历下融媒3",
-      "group": "山东",
+      "name": "云南文山市电视台",
+      "group": "云南",
       "sources": [
         {
-          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv03/index.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel17/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2684
+          "speed": 4216
         }
       ]
     },
     {
-      "name": "济南历下融媒4",
-      "group": "山东",
+      "name": "云南文山州公共",
+      "group": "云南",
       "sources": [
         {
-          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv04/index.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel8/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1749
+          "speed": 4321
         }
       ]
     },
     {
-      "name": "北京纪实科教",
-      "group": "北京",
+      "name": "云南文山州新闻综合",
+      "group": "云南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel7/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1702
+          "speed": 4297
         }
       ]
     },
     {
-      "name": "北京科教",
-      "group": "北京",
+      "name": "云南砚山频道",
+      "group": "云南",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "url": "http://m3u8.channel.wsrtv.com.cn/cms/videos/nmip-media/channellive/channel16/playlist.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2818
+          "speed": 4607
         }
       ]
     },
     {
-      "name": "环球旅游",
-      "group": "北京",
+      "name": "福建福州少儿",
+      "group": "福建",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 863
+          "speed": 13559
         }
       ]
     },
     {
-      "name": "四海钓鱼",
-      "group": "北京",
+      "name": "福建福州生活",
+      "group": "福建",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000229.m3u8",
+          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1106
+          "speed": 12006
         }
       ]
     },
     {
-      "name": "中华特产",
-      "group": "北京",
+      "name": "福建福州新闻",
+      "group": "福建",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000158.m3u8",
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 862
+          "speed": 16215
+        }
+      ]
+    },
+    {
+      "name": "福建云霄综合",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5278
+        }
+      ]
+    },
+    {
+      "name": "福州电视台少儿频道(FZTV少儿)",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11915
+        }
+      ]
+    },
+    {
+      "name": "福州广播电视台都市生活频道(FZTV3)",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13919
+        }
+      ]
+    },
+    {
+      "name": "福州广播电视台新闻综合频道(FZTV1)",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11650
+        }
+      ]
+    },
+    {
+      "name": "福州生活",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 14298
+        }
+      ]
+    },
+    {
+      "name": "云霄综合",
+      "group": "福建",
+      "sources": [
+        {
+          "url": "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8278
+        },
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6898
+        },
+        {
+          "url": "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian,",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2114
+        }
+      ]
+    },
+    {
+      "name": "哈尔滨新闻综合",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6959
+        }
+      ]
+    },
+    {
+      "name": "黑龙江都市",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/dushi_hd.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8738
+        },
+        {
+          "url": "https://idclive.hljtv.com:4430/live/dushi_hd.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5617
+        }
+      ]
+    },
+    {
+      "name": "黑龙江公共农业",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5041
+        }
+      ]
+    },
+    {
+      "name": "黑龙江哈尔滨新闻",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5190
+        }
+      ]
+    },
+    {
+      "name": "黑龙江文体",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8689
+        },
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4884
+        }
+      ]
+    },
+    {
+      "name": "黑龙江新闻法治",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2019
+        }
+      ]
+    },
+    {
+      "name": "黑龙江影",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljys_hd.m3u8?zheild",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4854
+        }
+      ]
+    },
+    {
+      "name": "七台河新闻综合",
+      "group": "黑龙江",
+      "sources": [
+        {
+          "url": "http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5657
+        }
+      ]
+    },
+    {
+      "name": "东莞新闻综合",
+      "group": "广东",
+      "sources": [
+        {
+          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21254
+        }
+      ]
+    },
+    {
+      "name": "番禺综合",
+      "group": "广东",
+      "sources": [
+        {
+          "url": "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6168
         }
       ]
     },
@@ -4566,7 +5730,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6499
+          "speed": 19418
         }
       ]
     },
@@ -4579,7 +5743,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4381
+          "speed": 9709
         }
       ]
     },
@@ -4592,7 +5756,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3139
+          "speed": 18504
         }
       ]
     },
@@ -4605,7 +5769,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1745
+          "speed": 25784
         }
       ]
     },
@@ -4614,201 +5778,38 @@
       "group": "广东",
       "sources": [
         {
-          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+          "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4205
-        },
-        {
-          "url": "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1560
+          "speed": 49152
         },
         {
           "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1555
-        }
-      ]
-    },
-    {
-      "name": "兵团五师双河新闻综合",
-      "group": "新疆",
-      "sources": [
-        {
-          "url": "https://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2404
-        }
-      ]
-    },
-    {
-      "name": "六师五家渠综合",
-      "group": "新疆",
-      "sources": [
-        {
-          "url": "https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1024
-        }
-      ]
-    },
-    {
-      "name": "玛纳斯综合",
-      "group": "新疆",
-      "sources": [
-        {
-          "url": "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1895
-        }
-      ]
-    },
-    {
-      "name": "五师双河影视",
-      "group": "新疆",
-      "sources": [
-        {
-          "url": "http://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1666
-        }
-      ]
-    },
-    {
-      "name": "五师双河综合",
-      "group": "新疆",
-      "sources": [
-        {
-          "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 5260
-        }
-      ]
-    },
-    {
-      "name": "江津经济生活",
-      "group": "重庆",
-      "sources": [
-        {
-          "url": "http://222.179.155.21:1935/ch0.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1450
-        }
-      ]
-    },
-    {
-      "name": "江津新闻综合",
-      "group": "重庆",
-      "sources": [
-        {
-          "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2870
+          "speed": 18724
         },
         {
-          "url": "http://222.179.155.21:1935/ch1.m3u8",
+          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1476
+          "speed": 11480
         }
       ]
     },
     {
-      "name": "铜梁综合",
-      "group": "重庆",
+      "name": "朝阳新闻综合",
+      "group": "湖北",
       "sources": [
         {
-          "url": "http://183.64.174.171:40123/ch1.m3u8?zzhongqd",
+          "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1863
-        }
-      ]
-    },
-    {
-      "name": "重庆汽摩",
-      "group": "重庆",
-      "sources": [
-        {
-          "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1027
-        }
-      ]
-    },
-    {
-      "name": "安徽固镇新闻",
-      "group": "安徽",
-      "sources": [
-        {
-          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1210
-        }
-      ]
-    },
-    {
-      "name": "安徽灵璧综合",
-      "group": "安徽",
-      "sources": [
-        {
-          "url": "http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1631
-        }
-      ]
-    },
-    {
-      "name": "固镇新闻",
-      "group": "安徽",
-      "sources": [
-        {
-          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3382
-        }
-      ]
-    },
-    {
-      "name": "灵璧综合",
-      "group": "安徽",
-      "sources": [
-        {
-          "url": "http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8?zanhd",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3845
+          "speed": 2508
         }
       ]
     },
@@ -4821,7 +5822,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2234
+          "speed": 15572
         }
       ]
     },
@@ -4834,7 +5835,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1399
+          "speed": 21254
         }
       ]
     },
@@ -4847,20 +5848,461 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1256
+          "speed": 22153
         }
       ]
     },
     {
-      "name": "CCTV-3",
-      "group": "地方",
+      "name": "荆门",
+      "group": "湖北",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000062.m3u8",
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8?zhubd",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1028
+          "speed": 20695
+        }
+      ]
+    },
+    {
+      "name": "荆门新闻综合",
+      "group": "湖北",
+      "sources": [
+        {
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 15887
+        }
+      ]
+    },
+    {
+      "name": "安徽固镇新闻",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13559
+        }
+      ]
+    },
+    {
+      "name": "安徽固镇影视",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "http://www.guzhenm.com:7004/hls/hd-live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7567
+        }
+      ]
+    },
+    {
+      "name": "安徽灵璧综合",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10213
+        }
+      ]
+    },
+    {
+      "name": "固镇新闻",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 13919
+        },
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10999
+        },
+        {
+          "url": "http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7864
+        }
+      ]
+    },
+    {
+      "name": "广德生活",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "https://live.gdtv.ah.cn/live/newsTV.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 17096
+        }
+      ]
+    },
+    {
+      "name": "灵璧综合",
+      "group": "安徽",
+      "sources": [
+        {
+          "url": "http://live.cms.anhuinews.com/video/s10003-lbtv/index.m3u8?zanhd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7786
+        }
+      ]
+    },
+    {
+      "name": "辽宁都市",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000610.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2259
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000068.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7419
+        }
+      ]
+    },
+    {
+      "name": "辽宁公共",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000481.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5260
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4599
+        }
+      ]
+    },
+    {
+      "name": "辽宁教育青少",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5173
+        },
+        {
+          "url": "http://dassby.qqff.top:99/live/辽宁教育青少/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2688
+        }
+      ]
+    },
+    {
+      "name": "辽宁经济",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6721
+        },
+        {
+          "url": "http://dassby.qqff.top:99/live/辽宁经济/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4545
+        },
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000076.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5803
+        }
+      ]
+    },
+    {
+      "name": "辽宁生活",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7117
+        },
+        {
+          "url": "http://dassby.qqff.top:99/live/辽宁生活/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1067
+        }
+      ]
+    },
+    {
+      "name": "辽宁体育",
+      "group": "辽宁",
+      "sources": [
+        {
+          "url": "http://dassby.qqff.top:99/live/辽宁体育/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1012
+        }
+      ]
+    },
+    {
+      "name": "江津经济生活",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://222.179.155.21:1935/ch0.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2523
+        }
+      ]
+    },
+    {
+      "name": "江津新闻综合",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://222.179.155.21:1935/ch1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2730
+        },
+        {
+          "url": "http://222.179.155.21:1935/ch1.m3u8?zzhongqd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2684
+        }
+      ]
+    },
+    {
+      "name": "荣昌综合",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8?zzhongqd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6499
+        },
+        {
+          "url": "http://183.64.181.25:40023/rongchang01.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6499
+        }
+      ]
+    },
+    {
+      "name": "铜梁综合",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://183.64.174.171:40123/ch1.m3u8?zzhongqd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4993
+        }
+      ]
+    },
+    {
+      "name": "重庆汽摩",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5173
+        }
+      ]
+    },
+    {
+      "name": "璧山综合",
+      "group": "重庆",
+      "sources": [
+        {
+          "url": "http://222.179.42.129:8181/hls1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5698
+        }
+      ]
+    },
+    {
+      "name": "菏泽经济生活",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live2/500K/tzwj_video.m3u8?shandd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6446
+        }
+      ]
+    },
+    {
+      "name": "菏泽新闻综合",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500k/tzwj_video.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 10082
+        },
+        {
+          "url": "http://live.hznet.tv:1935/live/live1/500K/tzwj_video.m3u8?shandd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6608
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒1",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv01/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2224
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒2",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv02/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2870
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒3",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv03/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4780
+        }
+      ]
+    },
+    {
+      "name": "济南历下融媒4",
+      "group": "山东",
+      "sources": [
+        {
+          "url": "https://jsylivealone302.iqilu.com:443/lixia/lixia_tv04/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2880
+        }
+      ]
+    },
+    {
+      "name": "福海维语综合",
+      "group": "新疆",
+      "sources": [
+        {
+          "url": "http://222.81.86.42:8060/hls/ch4/ch4.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1957
+        }
+      ]
+    },
+    {
+      "name": "六师五家渠综合",
+      "group": "新疆",
+      "sources": [
+        {
+          "url": "https://liveout.btzx.com.cn/62ds9e/d9vi5g.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 29676
+        }
+      ]
+    },
+    {
+      "name": "玛纳斯综合",
+      "group": "新疆",
+      "sources": [
+        {
+          "url": "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4737
         }
       ]
     },
@@ -4873,14 +6315,14 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2066
+          "speed": 5825
         },
         {
           "url": "http://112.46.85.60:8009/hls/4/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1459
+          "speed": 5025
         }
       ]
     },
@@ -4889,11 +6331,18 @@
       "group": "地方",
       "sources": [
         {
+          "url": "http://183.11.239.36:808/hls/93/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1416
+        },
+        {
           "url": "http://120.76.248.139/live/bfgd/4200000064.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1929
+          "speed": 4321
         }
       ]
     },
@@ -4906,7 +6355,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 948
+          "speed": 2368
         }
       ]
     },
@@ -4919,7 +6368,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2080
+          "speed": 6779
+        }
+      ]
+    },
+    {
+      "name": "CCTV-8",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2617
+        }
+      ]
+    },
+    {
+      "name": "CCTV-9",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://183.11.239.36:808/hls/27/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 849
+        }
+      ]
+    },
+    {
+      "name": "CCTV-11",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://61.136.172.236:9901/tsfile/live/0011_1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2069
         }
       ]
     },
@@ -4932,20 +6420,33 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1513
+          "speed": 6446
         }
       ]
     },
     {
-      "name": "CCTV-15",
+      "name": "CCTV-16",
       "group": "地方",
       "sources": [
         {
-          "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
+          "url": "http://183.11.239.36:808/hls/169/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 905
+          "speed": 1773
+        }
+      ]
+    },
+    {
+      "name": "CCTV4K",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5761
         }
       ]
     },
@@ -4954,11 +6455,18 @@
       "group": "地方",
       "sources": [
         {
+          "url": "http://8.138.7.223/tv/1905.php?id=LIVEOYY31H24H48NE",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2457
+        },
+        {
           "url": "http://8.138.7.223/tv/1905.php?id=LIVE8J4LTCXPI7QJ5",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1489
+          "speed": 2326
         }
       ]
     },
@@ -4971,7 +6479,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1739
+          "speed": 15887
+        }
+      ]
+    },
+    {
+      "name": "ARIRANG",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 896
         }
       ]
     },
@@ -4984,7 +6505,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1543
+          "speed": 1078
         }
       ]
     },
@@ -4997,7 +6518,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2190
+          "speed": 8886
         }
       ]
     },
@@ -5010,7 +6531,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5123
+          "speed": 9091
+        }
+      ]
+    },
+    {
+      "name": "CNA",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 961
         }
       ]
     },
@@ -5023,7 +6557,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4795
+          "speed": 21845
         }
       ]
     },
@@ -5032,18 +6566,44 @@
       "group": "地方",
       "sources": [
         {
-          "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 4946
-        },
-        {
           "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3048
+          "speed": 37449
+        },
+        {
+          "url": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 22153
+        }
+      ]
+    },
+    {
+      "name": "FUJIANCHILDREN'SCHANNEL",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 2344
+        }
+      ]
+    },
+    {
+      "name": "FUJIANSTRAITSTV",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5423
         }
       ]
     },
@@ -5056,7 +6616,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1980
+          "speed": 2003
         }
       ]
     },
@@ -5069,7 +6629,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3236
+          "speed": 10213
         }
       ]
     },
@@ -5082,7 +6642,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3090
+          "speed": 7419
         }
       ]
     },
@@ -5095,7 +6655,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2442
+          "speed": 15123
         }
       ]
     },
@@ -5108,7 +6668,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5597
+          "speed": 41391
         }
       ]
     },
@@ -5121,7 +6681,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3297
+          "speed": 6808
         }
       ]
     },
@@ -5134,7 +6694,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2139
+          "speed": 7943
         }
       ]
     },
@@ -5147,7 +6707,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3902
+          "speed": 13677
         }
       ]
     },
@@ -5160,7 +6720,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2299
+          "speed": 6003
         }
       ]
     },
@@ -5173,7 +6733,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1667
+          "speed": 7635
         }
       ]
     },
@@ -5186,7 +6746,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2516
+          "speed": 36578
         }
       ]
     },
@@ -5199,20 +6759,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2128
-        }
-      ]
-    },
-    {
-      "name": "QINGHAITV",
-      "group": "地方",
-      "sources": [
-        {
-          "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1686
+          "speed": 16556
         }
       ]
     },
@@ -5225,7 +6772,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6342
+          "speed": 20971
         }
       ]
     },
@@ -5238,7 +6785,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2901
+          "speed": 7525
+        }
+      ]
+    },
+    {
+      "name": "QTV3",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8107
         }
       ]
     },
@@ -5251,7 +6811,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 9649
+          "speed": 20426
         }
       ]
     },
@@ -5264,7 +6824,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6750
+          "speed": 19660
         }
       ]
     },
@@ -5277,7 +6837,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4506
+          "speed": 14563
+        }
+      ]
+    },
+    {
+      "name": "RTARABIC",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 944
+        }
+      ]
+    },
+    {
+      "name": "RTDOCРУССКИЙ",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1078
+        }
+      ]
+    },
+    {
+      "name": "RTNEWS",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 855
         }
       ]
     },
@@ -5290,20 +6889,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4612
+          "speed": 18289
         }
       ]
     },
     {
-      "name": "TONGHUATV",
+      "name": "XIAMENSTARTVCHINA",
       "group": "地方",
       "sources": [
         {
-          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3096
+          "speed": 2891
         }
       ]
     },
@@ -5312,18 +6911,18 @@
       "group": "地方",
       "sources": [
         {
-          "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3826
-        },
-        {
           "url": "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2712
+          "speed": 8100
+        },
+        {
+          "url": "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7943
         }
       ]
     },
@@ -5336,21 +6935,21 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3283
-        },
-        {
-          "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 2617
+          "speed": 14979
         },
         {
           "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2608
+          "speed": 4183
+        },
+        {
+          "url": "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 4085
         }
       ]
     },
@@ -5363,7 +6962,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2128
+          "speed": 4356
         }
       ]
     },
@@ -5376,7 +6975,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1988
+          "speed": 5386
         }
       ]
     },
@@ -5389,7 +6988,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1993
+          "speed": 11826
         }
       ]
     },
@@ -5402,7 +7001,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3177
+          "speed": 8738
+        }
+      ]
+    },
+    {
+      "name": "YANBIANCINESECOMPREHENSIVECHANNEL",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 7053
         }
       ]
     },
@@ -5415,7 +7027,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4612
+          "speed": 14979
         }
       ]
     },
@@ -5428,7 +7040,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3158
+          "speed": 6120
         }
       ]
     },
@@ -5441,7 +7053,59 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2316
+          "speed": 37449
+        }
+      ]
+    },
+    {
+      "name": "爱情公寓",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11336726",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1089
+        }
+      ]
+    },
+    {
+      "name": "爱情公寓(斗鱼)",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/douyu/4105989",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1060
+        }
+      ]
+    },
+    {
+      "name": "北京纪实科教",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6868
+        }
+      ]
+    },
+    {
+      "name": "北京科教",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 5423
         }
       ]
     },
@@ -5454,7 +7118,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3256
+          "speed": 6144
         }
       ]
     },
@@ -5467,20 +7131,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 807
+          "speed": 1308
         }
       ]
     },
     {
-      "name": "大秦赋",
+      "name": "父母爱情",
       "group": "地方",
       "sources": [
         {
-          "url": "https://live.metshop.top/huya/23903130",
+          "url": "https://live.metshop.top/yy/1354926650",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 868
+          "speed": 1024
+        }
+      ]
+    },
+    {
+      "name": "鬼吹灯之龙岭迷窟",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465863",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1018
+        }
+      ]
+    },
+    {
+      "name": "欢乐颂",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1382735624",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 963
         }
       ]
     },
@@ -5493,20 +7183,40 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1996
+          "speed": 5480
         }
       ]
     },
     {
-      "name": "纪实科教",
+      "name": "环球旅游",
       "group": "地方",
       "sources": [
         {
-          "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8",
+          "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 884
+          "speed": 6499
+        }
+      ]
+    },
+    {
+      "name": "金川乡村",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 14169
+        },
+        {
+          "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 8886
         }
       ]
     },
@@ -5515,44 +7225,64 @@
       "group": "地方",
       "sources": [
         {
+          "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 11480
+        },
+        {
           "url": "http://139.203.180.9:90/live/zhxw.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3360
-        }
-      ]
-    },
-    {
-      "name": "梨园",
-      "group": "地方",
-      "sources": [
-        {
-          "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 1029
+          "speed": 10347
         },
         {
-          "url": "http://live.dxhmt.cn:9080/19903718786/3159ec673c114135816d45dd52ad7396.m3u8",
+          "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 853
+          "speed": 8642
         }
       ]
     },
     {
-      "name": "梦中的那片海",
+      "name": "康熙微服私访记",
       "group": "地方",
       "sources": [
         {
-          "url": "https://live.metshop.top/huya/26355765",
+          "url": "https://live.metshop.top/huya/11342418",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 820
+          "speed": 928
+        }
+      ]
+    },
+    {
+      "name": "流水迢迢",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23865036",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1120
+        }
+      ]
+    },
+    {
+      "name": "柳舟计",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23860039",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1198
         }
       ]
     },
@@ -5561,18 +7291,18 @@
       "group": "地方",
       "sources": [
         {
-          "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
-          "stable": false,
-          "ok": 1,
-          "checks": 1,
-          "speed": 3762
-        },
-        {
           "url": "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1489
+          "speed": 26658
+        },
+        {
+          "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 12192
         }
       ]
     },
@@ -5585,7 +7315,40 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3799
+          "speed": 21254
+        }
+      ]
+    },
+    {
+      "name": "南宁都市生活",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 19909
+        }
+      ]
+    },
+    {
+      "name": "普陀电视台",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 52428
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 40329
         }
       ]
     },
@@ -5598,7 +7361,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1472
+          "speed": 43690
         }
       ]
     },
@@ -5611,7 +7374,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1851
+          "speed": 2741
         }
       ]
     },
@@ -5624,7 +7387,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3632
+          "speed": 11076
+        }
+      ]
+    },
+    {
+      "name": "庆余年",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352960",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1273
         }
       ]
     },
@@ -5637,20 +7413,33 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3353
+          "speed": 41391
         }
       ]
     },
     {
-      "name": "少年包青天第三部",
+      "name": "少年包青天第二部",
       "group": "地方",
       "sources": [
         {
-          "url": "https://live.metshop.top/yy/1382736814",
+          "url": "https://live.metshop.top/huya/11342425",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 827
+          "speed": 1179
+        }
+      ]
+    },
+    {
+      "name": "少年包青天第一部",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/11352958",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1075
         }
       ]
     },
@@ -5663,7 +7452,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 852
+          "speed": 859
+        }
+      ]
+    },
+    {
+      "name": "神探狄仁杰第二部",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/douyu/12655359",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1238
         }
       ]
     },
@@ -5676,7 +7478,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4128
+          "speed": 14838
         }
       ]
     },
@@ -5689,7 +7491,59 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 946
+          "speed": 1405
+        }
+      ]
+    },
+    {
+      "name": "四海钓鱼",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000229.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6241
+        }
+      ]
+    },
+    {
+      "name": "隋唐英雄传",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1352475619",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1332
+        }
+      ]
+    },
+    {
+      "name": "唐诡之西行",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/26355763",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 802
+        }
+      ]
+    },
+    {
+      "name": "天龙八部",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1351814644",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 981
         }
       ]
     },
@@ -5702,7 +7556,33 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 6581
+          "speed": 44938
+        }
+      ]
+    },
+    {
+      "name": "伪装者",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1354936244",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 846
+        }
+      ]
+    },
+    {
+      "name": "乌龙闯情关",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/26355767",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1047
         }
       ]
     },
@@ -5715,7 +7595,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 4344
+          "speed": 52428
         }
       ]
     },
@@ -5728,7 +7608,46 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 820
+          "speed": 1156
+        }
+      ]
+    },
+    {
+      "name": "西游记后传",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1353392400",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 809
+        }
+      ]
+    },
+    {
+      "name": "西游记续集",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/douyu/3113309",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 981
+        }
+      ]
+    },
+    {
+      "name": "仙剑奇侠传",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/yy/1382749903",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1129
         }
       ]
     },
@@ -5741,7 +7660,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3382
+          "speed": 23831
         }
       ]
     },
@@ -5754,7 +7673,40 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 5719
+          "speed": 34952
+        }
+      ]
+    },
+    {
+      "name": "象山综合",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 12582
+        },
+        {
+          "url": "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 12098
+        }
+      ]
+    },
+    {
+      "name": "笑看风云",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/29465858",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 928
         }
       ]
     },
@@ -5767,7 +7719,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1496
+          "speed": 5678
         }
       ]
     },
@@ -5780,7 +7732,20 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 830
+          "speed": 1280
+        }
+      ]
+    },
+    {
+      "name": "新闻综合",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 21254
         }
       ]
     },
@@ -5793,7 +7758,33 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 3845
+          "speed": 14169
+        }
+      ]
+    },
+    {
+      "name": "延禧攻略",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/26355864",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 1129
+        }
+      ]
+    },
+    {
+      "name": "永夜星河",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "https://live.metshop.top/huya/23734169",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 909
         }
       ]
     },
@@ -5806,7 +7797,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 961
+          "speed": 934
         }
       ]
     },
@@ -5815,11 +7806,31 @@
       "group": "地方",
       "sources": [
         {
+          "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 42509
+        },
+        {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8",
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 1457
+          "speed": 31457
+        }
+      ]
+    },
+    {
+      "name": "中华特产",
+      "group": "地方",
+      "sources": [
+        {
+          "url": "http://120.76.248.139/live/bfgd/4200000158.m3u8",
+          "stable": false,
+          "ok": 1,
+          "checks": 1,
+          "speed": 6990
         }
       ]
     },
@@ -5832,7 +7843,7 @@
           "stable": false,
           "ok": 1,
           "checks": 1,
-          "speed": 2512
+          "speed": 32099
         }
       ]
     }
